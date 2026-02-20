@@ -145,7 +145,9 @@ Hi-NRG, Synthwave, Fast Tempo, Female Vocals, Syncopated Bassline, 90s Anime Sty
       lyrics += `${tag}\n`;
     }
     for (const line of section.lines) {
-      if (line.trim()) {
+      if (line === '（スキップ）') {
+        lyrics += '\n';
+      } else if (line.trim()) {
         lyrics += `${line}\n`;
       }
     }
